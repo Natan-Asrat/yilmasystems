@@ -8,6 +8,9 @@
     <artifactId>yilmasystems-parent</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
+    <modules>
+        <module>reference-data</module>
+    </modules>
 
     <properties>
         <maven.compiler.release>25</maven.compiler.release>
