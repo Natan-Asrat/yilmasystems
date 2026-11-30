@@ -4,7 +4,7 @@ import java.util.Objects;
 
 /**
  * Pure ISO 3166-1 country identity (zero cross-package dependencies).
- * All country defaults live in com.myerp.refdata.defaults.
+ * All country defaults live in defaults.
  */
 public final class Country {
 
