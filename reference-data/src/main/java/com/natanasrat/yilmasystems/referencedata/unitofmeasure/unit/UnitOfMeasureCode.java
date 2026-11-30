@@ -1,4 +1,4 @@
-package com.natanasrat.yilmasystems.referencedata.unitofmeasure;
+package com.natanasrat.yilmasystems.referencedata.unitofmeasure.unit;
 
 import java.util.Objects;
 

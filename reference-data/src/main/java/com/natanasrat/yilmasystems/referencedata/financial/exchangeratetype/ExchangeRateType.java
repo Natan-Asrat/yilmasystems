@@ -1,4 +1,6 @@
-package com.natanasrat.yilmasystems.referencedata.financial;
+package com.natanasrat.yilmasystems.referencedata.financial.exchangeratetype;
+
+import com.natanasrat.yilmasystems.referencedata.financial.currency.CurrencyCode;
 
 import java.util.Objects;
 import java.util.Optional;

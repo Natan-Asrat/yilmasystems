@@ -1,4 +1,4 @@
-package com.natanasrat.yilmasystems.referencedata.geography;
+package com.natanasrat.yilmasystems.referencedata.geography.country;
 
 import java.util.Objects;
 

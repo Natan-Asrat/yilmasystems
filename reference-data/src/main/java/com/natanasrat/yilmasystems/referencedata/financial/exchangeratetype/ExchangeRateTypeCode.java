@@ -1,4 +1,4 @@
-package com.natanasrat.yilmasystems.referencedata.financial;
+package com.natanasrat.yilmasystems.referencedata.financial.exchangeratetype;
 import java.util.Objects;
 
 /**

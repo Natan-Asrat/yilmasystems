@@ -1,4 +1,6 @@
-package com.natanasrat.yilmasystems.referencedata.unitofmeasure;
+package com.natanasrat.yilmasystems.referencedata.unitofmeasure.unit;
+
+import com.natanasrat.yilmasystems.referencedata.unitofmeasure.dimension.DimensionCode;
 
 import java.math.BigDecimal;
 import java.util.Objects;

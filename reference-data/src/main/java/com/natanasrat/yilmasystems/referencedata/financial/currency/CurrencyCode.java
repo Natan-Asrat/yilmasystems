@@ -1,4 +1,4 @@
-package com.natanasrat.yilmasystems.referencedata.financial;
+package com.natanasrat.yilmasystems.referencedata.financial.currency;
 
 import java.util.Objects;
 

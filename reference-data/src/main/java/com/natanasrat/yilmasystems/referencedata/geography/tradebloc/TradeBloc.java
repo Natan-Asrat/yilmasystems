@@ -1,4 +1,4 @@
-package com.natanasrat.yilmasystems.referencedata.geography;
+package com.natanasrat.yilmasystems.referencedata.geography.tradebloc;
 
 import java.util.Objects;
 
