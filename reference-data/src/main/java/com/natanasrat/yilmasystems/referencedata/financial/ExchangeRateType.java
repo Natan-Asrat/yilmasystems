@@ -6,7 +6,7 @@ import java.util.Optional;
 /**
  * Pure static exchange rate type master data (zero cross-package dependencies).
  * Daily time-series ExchangeRate records live in fx-service.
- * Localized names live in com.myerp.refdata.i18n.ExchangeRateTypeText.
+ * Localized names live in i18n.ExchangeRateTypeText.
  */
 public final class ExchangeRateType {
 
