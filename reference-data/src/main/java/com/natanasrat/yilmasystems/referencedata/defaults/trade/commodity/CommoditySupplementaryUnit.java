@@ -1,4 +1,4 @@
-package com.natanasrat.yilmasystems.referencedata.defaults.commodity;
+package com.natanasrat.yilmasystems.referencedata.defaults.trade.commodity;
 
 import com.natanasrat.yilmasystems.referencedata.trade.commodity.CommodityCode;
 import com.natanasrat.yilmasystems.referencedata.unitofmeasure.unit.UnitOfMeasureCode;
