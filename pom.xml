@@ -11,6 +11,7 @@
     <modules>
         <module>shared/reference-data</module>
         <module>core/organization-core</module>
+        <module>core/calendar-core</module>
     </modules>
 
     <properties>
