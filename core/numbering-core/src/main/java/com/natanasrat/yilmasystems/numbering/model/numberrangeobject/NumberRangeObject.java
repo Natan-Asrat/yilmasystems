@@ -1,4 +1,4 @@
-package com.natanasrat.yilmasystems.numbering.model.numberrange;
+package com.natanasrat.yilmasystems.numbering.model.numberrangeobject;
 
 import java.util.Objects;
 
