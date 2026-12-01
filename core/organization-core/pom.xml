@@ -12,4 +12,12 @@
 
     <artifactId>organization-core</artifactId>
 
+    <dependencies>
+        <dependency>
+            <groupId>com.natanasrat.yilmasystems</groupId>
+            <artifactId>reference-data</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
+
 </project>
