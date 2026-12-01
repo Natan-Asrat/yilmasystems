@@ -1,4 +1,4 @@
-package com.natanasrat.yilmasystems.numbering.model;
+package com.natanasrat.yilmasystems.numbering.model.numberrange;
 
 public record NumberRangeObjectCode(String value) {
     public NumberRangeObjectCode {
