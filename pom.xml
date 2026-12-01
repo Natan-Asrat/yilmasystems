@@ -13,6 +13,7 @@
         <module>core/organization-core</module>
         <module>core/calendar-core</module>
         <module>core/address-core</module>
+        <module>core/fx-core</module>
     </modules>
 
     <properties>
